@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ikbol - Graphic Designer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">Ikbol</a>
+                <nav class="nav">
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Creative Graphic Designer</h1>
+                <p class="hero-subtitle">Transforming ideas into stunning visual experiences through logos, branding, and design</p>
+                <a href="#portfolio" class="btn-primary">View My Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3 class="service-title">Logo Design</h3>
+                    <p class="service-description">Custom logo designs that capture your brand's essence and leave a lasting impression</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3 class="service-title">Brand Identity</h3>
+                    <p class="service-description">Complete branding packages including guidelines, color palettes, and visual systems</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3 class="service-title">Digital Design</h3>
+                    <p class="service-description">Eye-catching designs for websites, social media, and digital marketing campaigns</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            
+            <!-- Filter Buttons -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="logo">Logotypes</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="logo">
+                    <img src="/placeholder.svg?height=400&width=400" alt="Modern Tech Logo">
+                    <div class="portfolio-overlay">
+                        <h3>Modern Tech Logo</h3>
+                        <p>Logo Design</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="branding">
+                    <img src="/placeholder.svg?height=400&width=400" alt="Coffee Brand Identity">
+                    <div class="portfolio-overlay">
+                        <h3>Coffee Brand Identity</h3>
+                        <p>Branding</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="logo">
+                    <img src="/placeholder.svg?height=400&width=400" alt="Minimalist App Logo">
+                    <div class="portfolio-overlay">
+                        <h3>Minimalist App Logo</h3>
+                        <p>Logo Design</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="branding">
+                    <img src="/placeholder.svg?height=400&width=400" alt="Restaurant Branding">
+                    <div class="portfolio-overlay">
+                        <h3>Restaurant Branding</h3>
+                        <p>Branding</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="logo">
+                    <img src="/placeholder.svg?height=400&width=400" alt="Eco Brand Logo">
+                    <div class="portfolio-overlay">
+                        <h3>Eco Brand Logo</h3>
+                        <p>Logo Design</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="branding">
+                    <img src="/placeholder.svg?height=400&width=400" alt="Fashion Branding">
+                    <div class="portfolio-overlay">
+                        <h3>Fashion Boutique</h3>
+                        <p>Branding</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="logo">
+                    <img src="/placeholder.svg?height=400&width=400" alt="Fitness Logo">
+                    <div class="portfolio-overlay">
+                        <h3>Fitness Studio Logo</h3>
+                        <p>Logo Design</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="branding">
+                    <img src="/placeholder.svg?height=400&width=400" alt="Bakery Branding">
+                    <div class="portfolio-overlay">
+                        <h3>Artisan Bakery</h3>
+                        <p>Branding</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="logo">
+                    <img src="/placeholder.svg?height=400&width=400" alt="Festival Logo">
+                    <div class="portfolio-overlay">
+                        <h3>Music Festival Logo</h3>
+                        <p>Logo Design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Ikbol. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
